@@ -90,6 +90,9 @@ vendor/lib64/libtfestriping.so
 vendor/lib64/libundistort_impl.so
 vendor/lib64/libvidhance.so
 vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so
+vendor/lib64/libAncFaceDetect.so
+vendor/lib64/libancbase_fd.so
+vendor/lib64/liblowlight_ai_portrait.arcsoft.so
 
 # Camera - Components
 vendor/lib64/camera/components/com.arcsoft.node.mfnr.so
